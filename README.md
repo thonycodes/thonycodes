@@ -20,12 +20,13 @@
   </a>
 </p>
 
-## Sobre
+## About Me
 
-- Acadêmico de Análise e Desenvolvimento de Sistemas (2º período) pelo Centro Universitário Augusto Motta (UNISUAM) com formação técnica em Desenvolvimento de Sistemas pelo SENAI.
-- Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
+Acadêmico de Análise e Desenvolvimento de Sistemas (2º período) pelo Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
 
-## Tecnologias
+Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
+
+## Stacks
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,java,mysql,git,github,vscode" alt="Tecnologias" />
