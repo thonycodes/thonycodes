@@ -28,8 +28,11 @@
 ## Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,ts,react,nodejs,bootstrap,tailwind,mysql,mongodb,git" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,ts,react,nodejs,bootstrap,tailwind,mysql,mongodb,git" alt="Tecnologias"/>
 </p>
+
+##
+
 
 <p align="center"><i>"Ser desenvolvedor é uma viagem onde a próxima parada é a solução de um problema.".</i><br /><sub>Thales Valentim</sub></p>
 
