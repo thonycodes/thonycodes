@@ -30,11 +30,7 @@
 
 ## Tecnologias
 
-Front-end<br> <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,tailwind" alt="Front-end" />
-
-Back-end<br> <img src="https://skillicons.dev/icons?i=nodejs,python" alt="Back-end" />
-
-Banco de dados<br> <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Banco de dados" />
+<p align="center"> <b>Front-end</b><br><br> <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,tailwind" alt="Front-end" /> </p> <p align="center"> <b>Back-end</b><br><br> <img src="https://skillicons.dev/icons?i=nodejs,python" alt="Back-end" /> </p> <p align="center"> <b>Banco de dados</b><br><br> <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Banco de dados" /> </p> <p align="center">
 
 ## Contribuições
 
