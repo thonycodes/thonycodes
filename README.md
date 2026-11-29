@@ -22,20 +22,15 @@
 
 ## Sobre mim
 
-- Acadêmico de Análise e Desenvolvimento de Sistemas (2º período) pelo Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
+- Acadêmico de Análise e Desenvolvimento de Sistemas (2º período) no Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
 - Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
 
 ## Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,bootstrap,tailwind,mysql,python,git" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,ts,react,nodejs,bootstrap,tailwind,mysql,mongodb,git" alt="Tecnologias" />
 </p>
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" alt="Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-GITHUB&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" alt="Top linguagens" />
-</p>
+<p align="center"><i>"Ser desenvolvedor é uma viagem onde a próxima parada é a solução de um problema.".</i><br /><sub>Thales Valentim</sub></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=00AAFF&height=120&section=footer" width="100%" />
