@@ -22,8 +22,11 @@
 
 ## Sobre mim
 
-- Acadêmico de Análise e Desenvolvimento de Sistemas (2º período) no Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
+- Acadêmico em Análise e Desenvolvimento de Sistemas (2º período) no Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
+
 - Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
+
+- Aberto a estágios, projetos colaborativos e trocas de experiência com outros desenvolvedores. Fale comigo pelos botões acima.
 
 ## Tecnologias
 
