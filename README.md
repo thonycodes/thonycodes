@@ -20,21 +20,24 @@
   </a>
 </p>
 
-## Sobre mim
+## 🙋‍♂️Sobre mim
 
 Acadêmico em Análise e Desenvolvimento de Sistemas (2º período) no Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
 
 Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
 
+
+
+
 - Aberto a estágios, projetos colaborativos e trocas de experiência com outros desenvolvedores. Fale comigo pelos botões acima. ☝️
 
-## Ferramentas
+## 🛠️Ferramentas
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,ts,react,nodejs,bootstrap,tailwind,mysql,mongodb,git" alt="Tecnologias"/>
 </p>
 
-## Contribuições
+## 📊Contribuições
 
 <p align="center"> <img src="./stats/github-stats.svg" alt="Estatísticas do GitHub" width="100%" /> </p>
 
