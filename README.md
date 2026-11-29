@@ -22,15 +22,17 @@
 
 ## Sobre mim
 
-- Acadêmico em Análise e Desenvolvimento de Sistemas (2º período) no Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
+Acadêmico em Análise e Desenvolvimento de Sistemas (2º período) no Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
 
-- Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
+Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
 
 - Aberto a estágios, projetos colaborativos e trocas de experiência com outros desenvolvedores. Fale comigo pelos botões acima. ☝️
 
-## Tecnologias
+## Ferramentas
 
-<p align="center"> <b>Front-end</b><br><br> <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,tailwind" alt="Front-end" /> </p> <p align="center"> <b>Back-end</b><br><br> <img src="https://skillicons.dev/icons?i=nodejs,python" alt="Back-end" /> </p> <p align="center"> <b>Banco de dados</b><br><br> <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Banco de dados" /> </p> <p align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,ts,react,nodejs,bootstrap,tailwind,mysql,mongodb,git" alt="Tecnologias"/>
+</p>
 
 ## Contribuições
 
