@@ -29,7 +29,8 @@ Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back
 
 
 
-- Aberto a estágios, projetos colaborativos e trocas de experiência com outros desenvolvedores. Fale comigo pelos botões acima. ☝️
+- Aberto a estágios, projetos colaborativos e trocas de experiência com outros desenvolvedores.
+- Fale comigo pelos botões acima. ☝️
 
 ## Ferramentas
 
