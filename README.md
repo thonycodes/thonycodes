@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=00AAFF&height=120&section=header" width="100%" />
 
-<h1 align="center">Hi there, I'm Anthony Bruno 👋</h1>
+<h1 align="center">Hi, I'm Anthony Bruno 👋</h1>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00AAFF&center=true&vCenter=true&width=435&lines=Software+Engineer;Full+Stack+Developer" alt="Typing SVG" />
@@ -22,23 +22,20 @@
 
 ## Sobre mim
 
-- Acadêmico em Análise e Desenvolvimento de Sistemas (2º período) no Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
+Acadêmico em Análise e Desenvolvimento de Sistemas (2º período) no Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
 
-- Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
+Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
 
-- Aberto a estágios, projetos colaborativos e trocas de experiência com outros desenvolvedores. Fale comigo pelos botões acima.
+- <strong>Front-end:</strong> HTML, CSS, JavaScript, Booststrap, Tailwind, React Js, TypeScript.
+- <strong>Back-end:</strong> Node.js, MySQL, MongoDB, Python.
+- <strong>Ferramentas:</strong> Figma, Git.
 
-## Tecnologias
+Aberto a estágios, projetos colaborativos e trocas de experiência com outros desenvolvedores. Fale comigo pelos botões acima. ☝️
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,ts,react,nodejs,bootstrap,tailwind,mysql,mongodb,git" alt="Tecnologias"/>
-</p>
 
-## Contruibuições
+## Contribuições
 
-<p align="center"> 
-  <img src="./stats/github-stats.svg" alt="Estatísticas do GitHub" width="100%"/>
-</p>
+<p align="center"> <img src="./stats/github-stats.svg" alt="Estatísticas do GitHub" width="100%" /> </p>
 
 <p align="center"><i>"Ser desenvolvedor é uma viagem onde a próxima parada é a solução de um problema.".</i><br /><sub>Thales Valentim</sub></p>
 
