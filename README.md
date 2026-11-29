@@ -20,7 +20,7 @@
   </a>
 </p>
 
-## About Me
+<h2 align="center">Sobre mim</h2>
 
 - Acadêmico de Análise e Desenvolvimento de Sistemas (2º período) pelo Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
 - Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
