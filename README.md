@@ -25,7 +25,7 @@
 - Acadêmico de Análise e Desenvolvimento de Sistemas (2º período) pelo Centro Universitário Augusto Motta (UNISUAM) com Formação Técnica em Desenvolvimento de Sistemas pelo SENAI.
 - Desenvolvo aplicações web completas, atuando tanto no front-end quanto no back-end, com foco em código limpo, organização e evolução contínua.
 
-## Stacks
+<h2 align="center">Tech stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,bootstrap,tailwind,mysql,python,git" alt="Tecnologias" />
