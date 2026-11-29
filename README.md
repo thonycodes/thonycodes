@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=00AAFF&height=120&section=header" width="100%" />
 
-<h1 align="center">Hi, I'm Anthony Bruno 👋</h1>
+<h1 align="center">Hi there, I'm Anthony Bruno 👋</h1>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00AAFF&center=true&vCenter=true&width=435&lines=Software+Engineer;Full+Stack+Developer" alt="Typing SVG" />
