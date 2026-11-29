@@ -28,7 +28,7 @@
 ## Stacks
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,bootstrap,tailwind,mysql,python,git,github" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,bootstrap,tailwind,mysql,python,git" alt="Tecnologias" />
 </p>
 
 ## GitHub Stats
